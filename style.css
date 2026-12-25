@@ -1,0 +1,16 @@
+:root{--ink:#161a19;--green:#14684f;--mist:#eef4f1;--line:#cfdad5}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:17px/1.7 "Segoe UI",system-ui,sans-serif;overflow-wrap:anywhere}
+h1,h2,h3,dt{font-family:"Libre Caslon Text",Georgia,serif;line-height:1.2}h1{font-size:clamp(2rem,5vw,3.4rem);margin:0 0 1rem;max-width:18ch}h2{margin:2.5rem 0 .8rem}
+a{color:var(--green)}a:focus-visible,button:focus-visible{outline:3px solid #e0a100;outline-offset:2px}
+.wrap{width:min(1040px,100% - 2.5rem);margin:auto}
+.bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;padding:.8rem 0}img{max-width:100%;height:auto;display:block}
+nav{display:flex;gap:1.4rem;flex-wrap:wrap}nav a{color:var(--ink);text-decoration:none;padding:.3rem 0;border-bottom:2px solid transparent}nav a:hover,nav [aria-current]{border-color:var(--green)}
+button{display:none;font:inherit;background:none;border:1px solid var(--ink);padding:.3rem .9rem}
+.hero{background:var(--mist);border-block:4px double var(--ink);padding:3.5rem 0}.hero p{max-width:55ch}
+.actions{display:flex;gap:.8rem;flex-wrap:wrap}.btn{background:var(--green);color:#fff;border:2px solid var(--green);padding:.6rem 1.3rem;text-decoration:none;font-weight:600}.btn.alt{background:none;color:var(--green)}
+article{padding:1rem 0 3rem}article>p,article>ul,article>dl{max-width:70ch}dt{font-weight:700;margin-top:1rem}dd{margin:0}
+.ledger>div{border-top:1px solid var(--line);padding:1rem 0}.ledger h3,.ledger p{margin:0 0 .4rem}
+.cta{background:var(--green);color:#fff;padding:1rem 0 2rem}.cta a{color:#fff}
+footer{background:var(--ink);color:#fff;padding:1rem 0 2rem}footer a{color:#a9e3cf}footer h2{font-size:1.15rem}address{font-style:normal}footer ul{list-style:none;padding:0;margin:0}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:0 2rem}.note{grid-column:1/-1;font-size:.85rem;border-top:1px solid #444;padding-top:1rem}
+@media(max-width:720px){.js button{display:block}.js nav{display:none;width:100%;flex-direction:column;gap:.3rem}.js nav.open{display:flex}}
